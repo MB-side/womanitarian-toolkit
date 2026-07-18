@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Womanitarian Toolkit — Overview</title>
+<meta name="description" content="Why the Womanitarian Toolkit exists, how it fits Oxfam's Womanitarian Project, and what the authors developed. Download the full guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#2F6B45;
+    --gold:#E8A33D;
+    --olive:#9FB233;
+    --orange:#DE6A22;
+    --teal:#2B8C93;
+    --red:#C0483F;
+    --ink:#20261F;
+    --ink-soft:#4B5449;
+    --paper:#FEFCF7;
+    --line:#E7E2D3;
+    --max:780px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2{
+    font-family:'Baloo 2',sans-serif;
+    font-weight:800;
+    margin:0;
+    color:var(--ink);
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-weight:500;
+  }
+  a{color:inherit;}
+
+  /* running header, echoes the toolkit's own book-spread corners */
+  .runner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 28px;
+    border-bottom:1px solid var(--line);
+  }
+  .runner span{color:var(--ink-soft);}
+  .runner .right{color:var(--green);}
+
+  main{max-width:var(--max); margin:0 auto; padding:0 28px;}
+
+  /* ---- hero ---- */
+  .hero{
+    text-align:center;
+    padding:64px 0 48px;
+  }
+  .badge{
+    position:relative;
+    width:132px;
+    height:132px;
+    margin:0 auto 28px;
+    color:var(--green);
+  }
+  .badge__ring{width:100%;height:100%;display:block;}
+  .badge__label{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:500;
+    font-size:11px;
+    letter-spacing:.08em;
+    color:#fff;
+    padding:0 30px;
+  }
+  .hero h1{font-size:clamp(30px,5vw,44px); line-height:1.15;}
+  .hero .tagline{
+    font-style:italic;
+    color:var(--ink-soft);
+    margin:14px 0 4px;
+    font-size:17px;
+  }
+  .hero .project-tag{
+    color:var(--green);
+    font-size:13px;
+    margin-bottom:30px;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:var(--green);
+    color:#fff;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    text-decoration:none;
+    padding:15px 26px;
+    border-radius:6px;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn:hover{background:#255938; transform:translateY(-1px);}
+  .btn:focus-visible{outline:3px solid var(--gold); outline-offset:3px;}
+  .btn svg{width:16px;height:16px;flex:none;}
+
+  /* ---- sections ---- */
+  section.block{
+    padding:44px 0;
+    border-top:1px solid var(--line);
+  }
+  .block .eyebrow{margin-bottom:10px;display:block;}
+  .block h2{font-size:24px;margin-bottom:14px;}
+  .block p{max-width:62ch; color:var(--ink-soft); margin:0;}
+  .block--about .eyebrow{color:var(--green);}
+  .block--use .eyebrow{color:var(--orange);}
+
+  .about-sub{margin-top:28px;}
+  .about-sub:first-of-type{margin-top:22px;}
+  .about-sub h3{
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    font-weight:600;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .about-sub p{max-width:62ch; color:var(--ink-soft); margin:0;}
+  ol.lettered{
+    list-style:lower-alpha;
+    max-width:62ch;
+    margin:12px 0 0;
+    padding-left:22px;
+    color:var(--ink-soft);
+  }
+  ol.lettered li{margin-bottom:6px;}
+
+  /* theme badge row */
+  .themes{
+    display:flex;
+    justify-content:space-between;
+    gap:18px;
+    margin-top:36px;
+  }
+  .theme{
+    flex:1;
+    text-align:center;
+  }
+  .theme .badge{width:84px;height:84px;margin-bottom:14px;}
+  .theme .badge__label{font-size:8.5px;padding:0 14px;}
+  .theme h3{
+    font-family:'Inter',sans-serif;
+    font-size:13px;
+    font-weight:600;
+    margin:0 0 6px;
+  }
+  .theme p{
+    font-size:12.5px;
+    color:var(--ink-soft);
+    margin:0;
+    max-width:20ch;
+    margin-inline:auto;
+  }
+
+  /* ---- download repeat ---- */
+  .cta-repeat{
+    text-align:center;
+    padding:48px 0;
+    border-top:1px solid var(--line);
+  }
+  .cta-repeat h2{font-size:22px; margin-bottom:8px;}
+  .cta-repeat p{color:var(--ink-soft); margin:0 0 22px; font-size:14px;}
+
+  /* ---- acknowledgments (quiet colophon) ---- */
+  .colophon{
+    border-top:1px solid var(--line);
+    padding:36px 0 20px;
+    font-size:13.5px;
+    color:var(--ink-soft);
+  }
+  .colophon .eyebrow{color:var(--ink-soft); display:block; margin-bottom:16px;}
+  .colophon dl{
+    display:grid;
+    grid-template-columns:170px 1fr;
+    gap:8px 16px;
+    margin:0 0 20px;
+  }
+  .colophon dt{font-weight:600; color:var(--ink);}
+  .colophon dd{margin:0;}
+  .colophon .fine-print{
+    font-size:12px;
+    line-height:1.6;
+    border-top:1px solid var(--line);
+    padding-top:16px;
+  }
+
+  footer{
+    text-align:center;
+    padding:24px 0 40px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    color:var(--ink-soft);
+  }
+
+  @media (max-width:600px){
+    .themes{flex-wrap:wrap;}
+    .theme{flex:0 0 42%;}
+    .runner{font-size:11px; padding:16px 18px;}
+    .colophon dl{grid-template-columns:1fr;}
+    .colophon dd{margin-bottom:6px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- reusable spiky-ring badge, echoing the toolkit's own circular theme icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="badge-ring" viewBox="0 0 100 100">
+      <g stroke="currentColor" stroke-width="3" stroke-linecap="round">
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(0 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(30 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(60 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(90 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(120 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(150 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(180 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(210 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(240 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(270 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(300 50 50)"/>
+        <line x1="50" y1="1" x2="50" y2="11" transform="rotate(330 50 50)"/>
+      </g>
+      <circle cx="50" cy="50" r="37" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="runner">
+  <span class="eyebrow">The Womanitarian Project</span>
+  <span class="eyebrow right">Toolkit Overview</span>
+</div>
+
+<main>
+
+  <section class="hero">
+    <div class="badge" style="color:var(--green)">
+      <svg class="badge__ring"><use href="#badge-ring"/></svg>
+      <span class="badge__label">TOOLKIT<br>OVERVIEW</span>
+    </div>
+    <h1>The Womanitarian Toolkit</h1>
+    <p class="tagline">Enabling gender-sensitive, women-led disaster response</p>
+    <p class="project-tag">A resource from Oxfam's Womanitarian Project, Solomon Islands</p>
+    <a class="btn" href="./womanitarian-guide-final.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+      Download the toolkit (PDF)
+    </a>
+  </section>
+
+  <section class="block block--about">
+    <span class="eyebrow">About this toolkit</span>
+
+    <div class="about-sub">
+      <h3>About Oxfam in Solomon Islands</h3>
+      <p>Oxfam in Solomon Islands was established in 2001 by Oxfam Australia. It is part of the Oxfam International confederation, which consists of 17 strongly interconnected national affiliates working in over 90 countries worldwide to challenge the systems and structures that perpetuate poverty and injustice. Oxfam has been a critical stakeholder in the humanitarian sector in Solomon Islands since its inception, and is the leading international NGO working in the area of gender, protection and humanitarian response. Along with the Ministry of Women, Youth, Children and Family Affairs (MWYCFA), Oxfam is the co-Chair of the Protection Committee (Cluster). It supports the Solomon Islands National Disaster Management Office (NDMO) during peacetime to mainstream gender and protection into policies and procedures, and to conduct assessments and distribute essential supplies to disaster affected communities.</p>
+    </div>
+
+    <div class="about-sub">
+      <h3>About the Women's Peace and Humanitarian Fund</h3>
+      <p>This project is funded by the Women's Peace and Humanitarian Fund (WPHF), a rapid financing mechanism supporting quality interventions to enhance the capacity of local women to prevent conflict, respond to crises and seize key peacebuilding opportunities. The WPHF is administered through UN Women Pacific Multi Country Office's Gender and Protection in Humanitarian Action programme, which works to strengthen the capacity of humanitarian actors in the Pacific to integrate gender and protection in their work, and to lead the mainstreaming of gender and protection through the entire humanitarian system at national level in countries across the Pacific region.</p>
+    </div>
+
+    <div class="about-sub">
+      <h3>About the Womanitarian Project</h3>
+      <p>The Womanitarian project builds on Oxfam's extensive experience working with government and non-government actors to ensure that gender is considered and mainstreamed across as aspects of disaster preparedness and response in Solomon Islands. The goal of the Womanitarian Project is to enable women to lead and contribute to a gender-sensitive disaster response. It aims to achieve this via three interconnected objectives:</p>
+      <ol class="lettered">
+        <li>Building the capacity of rural women's organisations and their members to make a meaningful contribution to disaster and humanitarian response;</li>
+        <li>Increase the number and contribution of women in decision-making structures relating to disaster management at a Provincial level; and</li>
+        <li>Advocate for the increased priority of gender and protection within disaster management frameworks at a National level.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block block--use">
+    <span class="eyebrow">How to use this toolkit</span>
+    <p>The toolkit is divided into four themes: Gender, Leadership, Preparing for Disasters, and Humanitarian Response. These can be delivered sequentially across three workshops as "The Womanitarian's Journey," or run separately depending on the needs and time constraints of your community.</p>
+
+    <div class="themes">
+      <div class="theme">
+        <div class="badge" style="color:var(--olive)">
+          <svg class="badge__ring"><use href="#badge-ring"/></svg>
+          <span class="badge__label">GENDER</span>
+        </div>
+        <h3>Gender</h3>
+        <p>Power, roles and decision-making in the community</p>
+      </div>
+      <div class="theme">
+        <div class="badge" style="color:var(--orange)">
+          <svg class="badge__ring"><use href="#badge-ring"/></svg>
+          <span class="badge__label">LEADERSHIP</span>
+        </div>
+        <h3>Leadership</h3>
+        <p>Confidence, public speaking and working in teams</p>
+      </div>
+      <div class="theme">
+        <div class="badge" style="color:var(--teal)">
+          <svg class="badge__ring"><use href="#badge-ring"/></svg>
+          <span class="badge__label">PREPARING FOR DISASTERS</span>
+        </div>
+        <h3>Preparing</h3>
+        <p>Vulnerability mapping and community action plans</p>
+      </div>
+      <div class="theme">
+        <div class="badge" style="color:var(--red)">
+          <svg class="badge__ring"><use href="#badge-ring"/></svg>
+          <span class="badge__label">HUMANITARIAN RESPONSE</span>
+        </div>
+        <h3>Response</h3>
+        <p>Working with government and other responders</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-repeat">
+    <h2>Get the full toolkit</h2>
+    <p>Every module, activity and template, ready to print or run from the page.</p>
+    <a class="btn" href="./womanitarian-guide-final.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+      Download the PDF
+    </a>
+  </section>
+
+  <section class="colophon">
+    <span class="eyebrow">Acknowledgments</span>
+    <dl>
+      <dt>Project donor</dt>
+      <dd>Women's Peace and Humanitarian Fund, administered by the UN Women Pacific Multi-Country Office</dd>
+      <dt>Project team</dt>
+      <dd>Michael Burnside, Hannah Jay &amp; Sally Asker</dd>
+      <dt>Oxfam in Solomon Islands</dt>
+      <dd>Kiri Dicker, Adi Bennett, Lorima Tuke &amp; Afu Billy</dd>
+      <dt>Design and illustration</dt>
+      <dd>Anthia Mirawidya</dd>
+    </dl>
+    <p class="fine-print">© Oxfam Australia. The views expressed in this publication are those of the authors and do not necessarily represent the views of Oxfam, UN Women, the United Nations, or any of its affiliated organisations.</p>
+  </section>
+
+</main>
+
+<footer>
+  THE WOMANITARIAN PROJECT — SOLOMON ISLANDS
+</footer>
+
+</body>
+</html>
